@@ -1,0 +1,7 @@
+# Banco vetorial gerado pelo notebook (recriado ao rodar a celula de embeddings)
+chroma_db/
+
+# Ambiente e cache
+.venv/
+__pycache__/
+.ipynb_checkpoints/

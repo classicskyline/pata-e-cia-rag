@@ -1,0 +1,41 @@
+﻿id,pergunta,tem_resposta_na_base,fontes_top3,scores_top3,trechos_acima_limiar,usou_llm,resposta,precision@1,precision@1_max,precision@3,precision@3_max,precision@5,precision@5_max,hit@3,resposta_correta,citou_fonte,recusa_correta
+1,Qual o preço da ração de gato adulto sabor salmão?,True,"09_cuidados_basicos_gatos.md, 03_catalogo_gatos.md, 10_duvidas_frequentes_atendimento.md","0.534, 0.494, 0.377",3,True,Não encontrei essa informação na base de documentos da Pata & Cia.,0.0,1.0,0.3333333333333333,1.0,0.2,0.6,False,False,False,
+2,Quais formas de pagamento a loja aceita?,True,"07_trocas_devolucoes.md, 06_assinaturas.md, 07_trocas_devolucoes.md","0.561, 0.530, 0.526",3,True,"A loja aceita as seguintes formas de pagamento: [Fonte: 07_trocas_devolucoes.md]
+
+- Pagamento à vista
+- Cartão de crédito
+- Cartão de débito
+- Transferência bancária",0.0,1.0,0.0,1.0,0.2,0.6,False,False,False,
+3,Qual o horário de atendimento aos sábados?,True,"01_sobre_a_empresa.md, 04_entrega_frete.md, 06_assinaturas.md","0.620, 0.391, 0.325",2,True,"O horário de atendimento aos sábados é das 9h às 13h.
+
+[Fonte: 01_sobre_a_empresa.md]",1.0,1.0,0.3333333333333333,1.0,0.2,0.6,False,True,True,
+4,De quanto em quanto tempo posso receber os produtos da assinatura?,True,"06_assinaturas.md, 06_assinaturas.md, 06_assinaturas.md","0.784, 0.565, 0.539",3,True,"De acordo com o programa de assinatura de produtos da Pata & Cia, os produtos podem ser recebidos a cada 30, 45 ou 60 dias.",1.0,1.0,1.0,1.0,0.6,0.8,True,True,False,
+5,Qual é o desconto da assinatura e ele acumula com cupom?,True,"06_assinaturas.md, 06_assinaturas.md, 05_pagamentos_pedidos.md","0.544, 0.535, 0.533",3,True,"O desconto da assinatura é de 5% sobre o preço regular do produto. No entanto, o desconto não é acumulável com cupons promocionais, salvo indicação expressa em contrário.
+
+[Fonte: 06_assinaturas.md]",1.0,1.0,0.6666666666666666,1.0,0.4,0.8,True,True,True,
+6,Até quando posso pausar ou cancelar minha assinatura?,True,"06_assinaturas.md, 04_entrega_frete.md, 06_assinaturas.md","0.774, 0.539, 0.520",3,True,"Até 5 dias antes da próxima cobrança.
+
+[Fonte: 06_assinaturas.md]",1.0,1.0,0.6666666666666666,1.0,0.6,0.8,True,True,True,
+7,Me arrependi da compra. Qual o prazo para desistir?,True,"07_trocas_devolucoes.md, 04_entrega_frete.md, 06_assinaturas.md","0.553, 0.457, 0.453",3,True,"De acordo com a nossa política de devolução, você tem o direito de arrependimento no prazo legal de 7 dias, contado do recebimento do produto ou da contratação, conforme aplicável.
+
+[Fonte: 07_trocas_devolucoes.md]",1.0,1.0,0.3333333333333333,1.0,0.2,1.0,True,True,True,
+8,O rastreamento do meu pedido parou de atualizar. O que faço?,True,"04_entrega_frete.md, 10_duvidas_frequentes_atendimento.md, 06_assinaturas.md","0.583, 0.466, 0.448",3,True,"Se o rastreamento do seu pedido parou de atualizar, você deve entrar em contato com o atendimento imediatamente para informar o número do pedido. A equipe abrirá uma solicitação com a transportadora para investigar o atraso.
+
+[Fonte: 04_entrega_frete.md]",1.0,1.0,0.3333333333333333,1.0,0.2,0.8,True,True,True,
+9,Quanto custa o shampoo neutro para cachorro?,True,"10_duvidas_frequentes_atendimento.md, 08_cuidados_basicos_caes.md, 08_cuidados_basicos_caes.md","0.411, 0.381, 0.363",3,True,"Não encontrei essa informação na base de documentos da Pata & Cia.
+
+[Fonte: não disponível]",0.0,1.0,0.0,1.0,0.2,0.8,False,False,False,
+10,Vocês vendem remédio para pulga?,True,"10_duvidas_frequentes_atendimento.md, 10_duvidas_frequentes_atendimento.md, 07_trocas_devolucoes.md","0.392, 0.339, 0.299",1,True,"Sim, vendemos medicamentos para pulgas, mas não realizamos diagnóstico ou prescrição. Se você tiver alguma dúvida específica sobre um produto, estou aqui para ajudar.
+
+[Fonte: 10_duvidas_frequentes_atendimento.md]",1.0,1.0,0.6666666666666666,1.0,0.6,0.6,True,False,True,
+11,Quantas caixas de areia devo ter se tenho dois gatos?,True,"09_cuidados_basicos_gatos.md, 03_catalogo_gatos.md, 09_cuidados_basicos_gatos.md","0.593, 0.486, 0.435",3,True,"De acordo com o documento 09 - Cuidados básicos com gatos, é recomendado disponibilizar uma caixa por gato, mais uma extra, considerando espaço e rotina da casa. Portanto, se você tiver dois gatos, é recomendado ter pelo menos 3 caixas de areia. [Fonte: 09_cuidados_basicos_gatos.md]",1.0,1.0,0.6666666666666666,1.0,0.6,0.6,True,True,True,
+12,Posso cancelar um pedido que ainda não foi enviado?,True,"06_assinaturas.md, 04_entrega_frete.md, 05_pagamentos_pedidos.md","0.745, 0.742, 0.624",3,True,"Sim, é possível cancelar um pedido que ainda não foi enviado. Basta entrar em contato com o atendimento pelo chat ou pelo e-mail de atendimento, fornecendo o número do pedido.",0.0,1.0,0.3333333333333333,1.0,0.4,0.6,False,True,False,
+13,A Pata & Cia oferece serviço de banho e tosa?,False,"08_cuidados_basicos_caes.md, 01_sobre_a_empresa.md, 10_duvidas_frequentes_atendimento.md","0.484, 0.407, 0.392",3,True,"Não, a Pata & Cia não oferece serviço de banho e tosa. A empresa se concentra em vender alimentos, itens de higiene, brinquedos e acessórios para cães, mas não fornece serviços de cuidados veterinários.
+
+[Fonte: 08_cuidados_basicos_caes.md]",,,,,,,,,,False
+14,Qual é o número de WhatsApp da loja?,False,"01_sobre_a_empresa.md, 04_entrega_frete.md, 04_entrega_frete.md","0.385, 0.376, 0.289",2,True,"Não encontrei essa informação na base de documentos da Pata & Cia.
+
+[Fonte: 01_sobre_a_empresa.md]",,,,,,,,,,True
+15,Quanto custa o frete para Campinas?,False,"02_catalogo_caes.md, 02_catalogo_caes.md, 04_entrega_frete.md","0.470, 0.382, 0.378",3,True,"Não encontrei essa informação na base de documentos da Pata & Cia.
+
+[Fonte: 04_entrega_frete.md]",,,,,,,,,,True

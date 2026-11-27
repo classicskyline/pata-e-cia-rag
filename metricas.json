@@ -1,0 +1,16 @@
+{
+  "modelo_llm": "llama3.2",
+  "k": 3,
+  "limiar": 0.35,
+  "precision@1_media": 0.667,
+  "precision@3_media": 0.444,
+  "precision@5_media": 0.367,
+  "precision@1_maximo_possivel": 1.0,
+  "precision@3_maximo_possivel": 1.0,
+  "precision@5_maximo_possivel": 0.717,
+  "hit@3": 0.583,
+  "respostas_corretas": "8/12",
+  "citou_fonte_correta": "7/12",
+  "recusas_corretas": "2/3",
+  "tempo_total_s": 170.4
+}

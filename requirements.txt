@@ -1,0 +1,23 @@
+# Sistema RAG Pata & Cia (Python 3.10 a 3.12)
+# O LLM roda fora do Python, no Ollama (https://ollama.com), com o modelo llama3.2
+
+# Orquestracao (LangChain)
+langchain>=0.3
+langchain-core>=0.3
+langchain-community>=0.3
+langchain-text-splitters>=0.3
+langchain-huggingface>=0.1
+langchain-ollama>=0.2
+
+# Embeddings e banco vetorial
+sentence-transformers>=3.0
+chromadb>=0.5
+
+# Avaliacao e utilidades
+numpy>=1.26
+pandas>=2.0
+requests>=2.31
+
+# Interface
+notebook>=7.0
+gradio>=4.0

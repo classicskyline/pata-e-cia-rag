@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "pergunta": "Qual o preço da ração de gato adulto sabor salmão?",
+    "docs_relevantes": [
+      "03_catalogo_gatos.md"
+    ],
+    "trecho_chave": "R$ 89,90",
+    "resposta_contem": [
+      "89,90"
+    ]
+  },
+  {
+    "id": 2,
+    "pergunta": "Quais formas de pagamento a loja aceita?",
+    "docs_relevantes": [
+      "05_pagamentos_pedidos.md"
+    ],
+    "trecho_chave": "cartão de crédito, Pix e boleto",
+    "resposta_contem": [
+      "pix"
+    ]
+  },
+  {
+    "id": 3,
+    "pergunta": "Qual o horário de atendimento aos sábados?",
+    "docs_relevantes": [
+      "01_sobre_a_empresa.md"
+    ],
+    "trecho_chave": "aos sábados, das 9h às 13h",
+    "resposta_contem": [
+      "13h",
+      "13 h",
+      "13:00"
+    ]
+  },
+  {
+    "id": 4,
+    "pergunta": "De quanto em quanto tempo posso receber os produtos da assinatura?",
+    "docs_relevantes": [
+      "06_assinaturas.md"
+    ],
+    "trecho_chave": "a cada 30, 45 ou 60 dias",
+    "resposta_contem": [
+      "45"
+    ]
+  },
+  {
+    "id": 5,
+    "pergunta": "Qual é o desconto da assinatura e ele acumula com cupom?",
+    "docs_relevantes": [
+      "06_assinaturas.md"
+    ],
+    "trecho_chave": "desconto fictício de 5%",
+    "resposta_contem": [
+      "5%",
+      "5 %",
+      "cinco por cento"
+    ]
+  },
+  {
+    "id": 6,
+    "pergunta": "Até quando posso pausar ou cancelar minha assinatura?",
+    "docs_relevantes": [
+      "06_assinaturas.md"
+    ],
+    "trecho_chave": "respeitando o limite de 5 dias antes da próxima cobrança",
+    "resposta_contem": [
+      "5 dias",
+      "cinco dias"
+    ]
+  },
+  {
+    "id": 7,
+    "pergunta": "Me arrependi da compra. Qual o prazo para desistir?",
+    "docs_relevantes": [
+      "07_trocas_devolucoes.md"
+    ],
+    "trecho_chave": "no prazo legal de 7 dias",
+    "resposta_contem": [
+      "7 dias",
+      "sete dias"
+    ]
+  },
+  {
+    "id": 8,
+    "pergunta": "O rastreamento do meu pedido parou de atualizar. O que faço?",
+    "docs_relevantes": [
+      "04_entrega_frete.md"
+    ],
+    "trecho_chave": "sem atualização por mais de 5 dias úteis",
+    "resposta_contem": [
+      "5 dias úteis",
+      "cinco dias úteis",
+      "número do pedido"
+    ]
+  },
+  {
+    "id": 9,
+    "pergunta": "Quanto custa o shampoo neutro para cachorro?",
+    "docs_relevantes": [
+      "02_catalogo_caes.md"
+    ],
+    "trecho_chave": "R$ 29,90",
+    "resposta_contem": [
+      "29,90"
+    ]
+  },
+  {
+    "id": 10,
+    "pergunta": "Vocês vendem remédio para pulga?",
+    "docs_relevantes": [
+      "10_duvidas_frequentes_atendimento.md"
+    ],
+    "trecho_chave": "Medicamentos e tratamentos não fazem parte",
+    "resposta_contem": [
+      "não vende",
+      "não comercializa",
+      "não fazem parte",
+      "não faz parte"
+    ]
+  },
+  {
+    "id": 11,
+    "pergunta": "Quantas caixas de areia devo ter se tenho dois gatos?",
+    "docs_relevantes": [
+      "09_cuidados_basicos_gatos.md"
+    ],
+    "trecho_chave": "uma caixa por gato, mais uma extra",
+    "resposta_contem": [
+      "três",
+      "3 caixas",
+      "mais uma",
+      "extra"
+    ]
+  },
+  {
+    "id": 12,
+    "pergunta": "Posso cancelar um pedido que ainda não foi enviado?",
+    "docs_relevantes": [
+      "05_pagamentos_pedidos.md"
+    ],
+    "trecho_chave": "enquanto o pedido ainda não tiver sido despachado",
+    "resposta_contem": [
+      "sim",
+      "pode"
+    ]
+  },
+  {
+    "id": 13,
+    "pergunta": "A Pata & Cia oferece serviço de banho e tosa?",
+    "docs_relevantes": [],
+    "trecho_chave": null,
+    "resposta_contem": []
+  },
+  {
+    "id": 14,
+    "pergunta": "Qual é o número de WhatsApp da loja?",
+    "docs_relevantes": [],
+    "trecho_chave": null,
+    "resposta_contem": []
+  },
+  {
+    "id": 15,
+    "pergunta": "Quanto custa o frete para Campinas?",
+    "docs_relevantes": [],
+    "trecho_chave": null,
+    "resposta_contem": []
+  }
+]
